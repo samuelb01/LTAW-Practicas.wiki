@@ -1,4 +1,5 @@
 # Página principal
+¡¡¡Bienvenidos a la página de prácticas de LTAW de Samuel!!! :)
 
 ## Contenido
 * [CV](##CV)
