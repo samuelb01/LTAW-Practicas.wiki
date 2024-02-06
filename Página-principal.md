@@ -4,7 +4,7 @@
 ¡¡¡Bienvenidos a la página de prácticas de LTAW de Samuel!!! :)
 
 ## Contenido
-* [CV](##CV)
+* [CV](#CV)
 * [link](Equipo técnico utilizado)
 
 
