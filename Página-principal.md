@@ -4,11 +4,11 @@
 ¡¡¡Bienvenidos a la página de prácticas de LTAW de Samuel!!! :)
 
 ## Contenido
-* [CV](#CV)
+* [CV](#CV Samuel)
 * [link](Equipo técnico utilizado)
 
 
-## CV
+## CV Samuel
 * Samuel Bellón
 * 22 años 
 
