@@ -1,7 +1,15 @@
-Welcome to the LTAW-Practicas wiki!
+# Página principal
+
+## Contenido
+* [CV](##CV)
+* [link](Equipo técnico utilizado)
 
 
-Por hacer:
+## CV
+Aquí voy a escribir sobre mi CV
+
+
+## Por hacer:
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
