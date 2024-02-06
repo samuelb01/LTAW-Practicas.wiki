@@ -1,3 +1,5 @@
+![](https://github.com/samuelb01/LTAW-Practicas/blob/a47c3a5482a3b2f7de17a6cbd1473d1709fa7aa7/P0/logo-eif.jpg)
+
 # Página principal
 ¡¡¡Bienvenidos a la página de prácticas de LTAW de Samuel!!! :)
 
@@ -9,10 +11,17 @@
 ## CV
 * Samuel Bellón
 * 22 años 
-### Estudios
+
+#### Estudios
 * Actualmente cursando [Grado en Ingenería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia) 
 en [Universidad Rey Juan Carlos](https://www.urjc.es)
 
+#### Idiomas
+* Español (Nativo)
+* Inglés (B2)
+
+#### Habilidades
+* Conocimientos sobre programación en _Python_, _Pascal_, _HTML_, _CSS_, _JavaScript_ y _Swift_.
 
 ## Por hacer:
 * DONE Portada o cabecera general (para saber en qué lugar de la wiki estamos)
