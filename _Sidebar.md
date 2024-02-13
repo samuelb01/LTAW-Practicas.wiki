@@ -1,6 +1,6 @@
 https://github.com/samuelb01/LTAW-Practicas/wiki
 
-## Documentación
+# Documentación
 
 * [Práctica 1](https://github.com/samuelb01/LTAW-Practicas/wiki/PR%C3%81CTICA-1)
 * Práctica 2
