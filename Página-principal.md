@@ -8,7 +8,7 @@
   * [Estudios](#Estudios)
   * [Idiomas](#Idiomas)
   * [Habilidades](#Habilidades)
-* [Equipo utilizado](Equipo técnico utilizado)
+* [Equipo utilizado](#Equipo utilizado)
 * [Licencia](#Licencia)
 
 ## CV Samuel
@@ -26,7 +26,7 @@ en [Universidad Rey Juan Carlos](https://www.urjc.es)
 ### Habilidades
 * Conocimientos sobre programación en _Python_, _Pascal_, _HTML_, _CSS_, _JavaScript_ y _Swift_.
 
-# Descripción técnica del equipo utilizado
+# Equipo utilizado
 | Equipo | Sistema Operativo | CPU | RAM |
 |--------|-------------------|-----|-----|
 | ASUS ROG STRIX | Windows 11 Home x64bits | AMD Ryzen 7 4800H with Radeon Graphics | 16GB |
