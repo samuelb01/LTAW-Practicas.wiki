@@ -10,7 +10,6 @@
 * [Licencia](#Licencia)
   * [Puesta en marcha del servidor web](#Puesta-en-marcha-del-servidor-web)
   * [Muestra tienda](#Muestra-tienda)
-Puesta en marcha del servidor web
 
 
 # Documentación técnica
