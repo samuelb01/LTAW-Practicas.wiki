@@ -40,7 +40,7 @@ const { url } = require('inspector');
 ```js
 // Puerto que se va a utilizar (9090)
 const PORT = 9090;
-´´´
+```
 
 * Función que lee los ficheros y devuleve un callback cuando se termina
 ```js
@@ -56,7 +56,7 @@ function leerFichero(fichero, callback) {
         }
     });
 }
-´´´
+```
 
 * Se crea la constante servidor que gestionará las peticiones, y dependiendo del recurso pedido se declará el Content-Type y el recurso, gracias al uso de condicionales.
 ```js
@@ -114,13 +114,14 @@ const server = http.createServer((req, res) => {
 
     });
 });
-´´´
+```
+
 * El puerto se inicia de la siguiente manera
 ```js
 server.listen(PORT, () => {
     console.log("Escuchando en puerto: " + PORT);
 })
-´´´
+```
 
 # Manual de usuario
 ## Puesta en marcha del servidor web
