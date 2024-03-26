@@ -16,6 +16,15 @@ Se ha decidio crear una tienda de figuras Funko llamada _FunkoVerse_.
 * En la página principal, cuando se pasa el cursor por encima de algún producto se porduce una pequeña animación de resalto de las sombras.
 * Cuando el cusor se sitúa encima del botón "Más información" este cambia de color.
 * En la página de cada producto, se ha redactado una descripción personalizada para cada uno.
+* Para una mejor organización de los archivos a gestionar, se han creado varias carpetas
+  * _Pages_ para las páginas html.
+  * _Styles_ para las páginas de estilo css.
+  * _Images_ para las imágenes
+
+
+## Front-end
+La página principal de al tienda es el archivo _tienda.html_.
+El resto de páginas se muestras 
 
 
 
