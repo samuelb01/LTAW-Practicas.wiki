@@ -134,4 +134,7 @@ server.listen(PORT, () => {
 
 ## Muestra tienda
 En el siguiente vídeo se puede apreciar un vistazo general de la tienda.
-![video-muestra-tienda](https://github.com/samuelb01/LTAW-Practicas/blob/2d4f17fb69b773b50c8f27bfd4f5f39b4920da0f/P1/wiki/muestra-pagina-error.gif)
+![video de muestra de la tienda](https://github.com/samuelb01/LTAW-Practicas/blob/495c2f42e16429f5ef75beb5922e5ecd162f60c6/P1/wiki/muestra-tienda.gif)
+
+También se puede ver en el siguiente vídeo un ejemplo de qué ocurriría si se introduce mal un directorio.
+![video de la página de error](https://github.com/samuelb01/LTAW-Practicas/blob/2d4f17fb69b773b50c8f27bfd4f5f39b4920da0f/P1/wiki/muestra-pagina-error.gif)
