@@ -33,12 +33,3 @@ en [Universidad Rey Juan Carlos](https://www.urjc.es)
 
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/blob/7a739a24cb9f178269e9a165e605cc5f41d5ec45/P0/licencia_CC-By-SA.png)
-
-# Por hacer:
-* DONE Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-* EN PROCESO Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* DONE Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* DONE Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* DONE Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* DONE Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* DONE Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
