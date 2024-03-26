@@ -25,5 +25,5 @@ Se ha decidio crear una tienda de figuras Funko llamada _FunkoVerse_.
 2. Debe descargar [Visual Studio Code](https://code.visualstudio.com/) y [Node.js](https://nodejs.org/en).
 3. Una vez instalado Visual Studio Code debe ejecutar con node.js el archivo tienda.js.
 ![comando](https://github.com/samuelb01/LTAW-Practicas/blob/51d9f93e72e2f9457c820e9861dd116d66b6bd91/P1/wiki/comando.png)
-4. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/).
+4. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/)
 5. Ahora puede utilizar la tienda a su antojo.
