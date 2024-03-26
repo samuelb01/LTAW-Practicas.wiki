@@ -134,4 +134,4 @@ server.listen(PORT, () => {
 
 ## Muestra tienda
 En el siguiente vídeo se puede apreciar un vistazo general de la tienda.
-![video-muestra-tienda](https://github.com/samuelb01/LTAW-Practicas/blob/af02208a6ba00af38f46f442599c869ad603f80d/P1/wiki/muestra-tienda.mp4)
+![video-muestra-tienda](https://github.com/samuelb01/LTAW-Practicas/blob/2d4f17fb69b773b50c8f27bfd4f5f39b4920da0f/P1/wiki/muestra-pagina-error.gif)
