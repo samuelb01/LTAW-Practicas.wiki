@@ -18,15 +18,109 @@ Se ha decidio crear una tienda de figuras Funko llamada _FunkoVerse_.
 * En la página de cada producto, se ha redactado una descripción personalizada para cada uno.
 * Para una mejor organización de los archivos a gestionar, se han creado varias carpetas
   * _Pages_ para las páginas html.
-  * _Styles_ para las páginas de estilo css.
+  * _Style_ para las páginas de estilo css.
   * _Images_ para las imágenes
 
 
 ## Front-end
-La página principal de al tienda es el archivo _tienda.html_.
-El resto de páginas se muestras 
+La página principal de la tienda es el archivo _tienda.html_.
+El resto de páginas se muestran cuando se pulsa el botón de cada producto _Más información_.
 
 
+## Back-end
+* Importar módulos a usar 
+```js
+// Importar módulos
+const http = require('http');   //-- Acceso a los elementos del módulo http 
+const fs = require('fs');   //-- Módulo fs para acceder con Node.js a los fichero del ordenador
+const { url } = require('inspector');
+```
+
+* Se declara el puerto a usar en una constante
+```js
+// Puerto que se va a utilizar (9090)
+const PORT = 9090;
+´´´
+
+* Función que lee los ficheros y devuleve un callback cuando se termina
+```js
+// Función para leer archivos
+function leerFichero(fichero, callback) {
+    fs.readFile(fichero, (err, data) => {
+        if (err) {
+            console.error("ERROR al leer el archivo:", fichero, err);
+            callback(err, null);
+        } else {
+            console.log(`Lectura completada de ${fichero}`);
+            callback(null, data);
+        }
+    });
+}
+´´´
+
+* Se crea la constante servidor que gestionará las peticiones, y dependiendo del recurso pedido se declará el Content-Type y el recurso, gracias al uso de condicionales.
+```js
+const server = http.createServer((req, res) => {
+    console.log("Petición recibida:", req.url);
+    
+    // Declarar el Content-Type y recurso
+    if (req.url.endsWith('.png')) {  //--PNG
+        content_type = 'image/png';
+        recurso = '.' + req.url;
+
+    } else if (req.url.endsWith('.html')) {  //-- HTML
+        content_type = 'text/html'
+        recurso = '.' + req.url;
+
+    } else if (req.url.endsWith('.css')) {  //--CSS
+        content_type = 'text/css';
+        recurso = '.' + req.url;
+
+    } else if (req.url.endsWith('.js')) {  //--JS
+        content_type = 'application/javascript';
+        recurso = '.' + req.url;
+        console.log('Ha llegado un js')
+        console.log(content_type)
+        console.log(recurso)
+
+    } else if (req.url.endsWith('.jpeg')) {  //--JPEG
+        content_type = 'image/jpeg';
+        recurso = '.' + req.url;
+
+    } else if (req.url == '/') {
+        content_type = 'text/html'
+        recurso = './Pages/tienda.html'
+
+    } else {  // Valor por defecto -> HTML - error.html
+        content_type = 'text/html'
+        recurso = './Pages/pagina-error.html'
+    }
+
+    leerFichero(recurso, (err, data) => {
+
+        if (err) {
+            res.statusCode = 404;             // Código de respuesta
+            res.statusMessage = "Not Found"; // Mensaje asociado al código
+            res.setHeader('Content-Type', 'text/html');
+            res.write(pagina_error);
+            res.end();
+        } else {
+            res.statusCode = 200;         // Código de respuesta
+            res.statusMessage = "OK";    // Mensaje asociado al código
+            res.setHeader('Content-Type', content_type);
+            res.write(data);
+            res.end();
+        }
+
+    });
+});
+´´´
+* El puerto se inicia de la siguiente manera
+```js
+server.listen(PORT, () => {
+    console.log("Escuchando en puerto: " + PORT);
+})
+´´´
 
 # Manual de usuario
 ## Puesta en marcha del servidor web
