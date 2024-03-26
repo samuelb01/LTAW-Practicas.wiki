@@ -131,3 +131,7 @@ server.listen(PORT, () => {
 ![comando](https://github.com/samuelb01/LTAW-Practicas/blob/51d9f93e72e2f9457c820e9861dd116d66b6bd91/P1/wiki/comando.png)
 4. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/)
 5. Ahora puede utilizar la tienda a su antojo.
+
+## Muestra tienda
+En el siguiente vídeo se puede apreciar un vistazo general de la tienda.
+![video-muestra-tienda](https://github.com/samuelb01/LTAW-Practicas/blob/af02208a6ba00af38f46f442599c869ad603f80d/P1/wiki/muestra-tienda.mp4)
