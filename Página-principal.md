@@ -1,4 +1,4 @@
-![](https://github.com/samuelb01/LTAW-Practicas/blob/a47c3a5482a3b2f7de17a6cbd1473d1709fa7aa7/P0/logo-eif.jpg)
+![](https://github.com/samuelb01/LTAW-Practicas/blob/a47c3a5482a3b2f7de17a6cbd1473d1709fa7aa7/P0/wiki/logo-eif.jpg)
 
 # Página principal
 ¡¡¡Bienvenidos a mi wiki de prácticas de LTAW, soy Samuel!!! ;)
@@ -32,4 +32,4 @@ en [Universidad Rey Juan Carlos](https://www.urjc.es)
 | ASUS ROG STRIX | Windows 11 Home x64bits | AMD Ryzen 7 4800H with Radeon Graphics | 16GB |
 
 # Licencia
-![](https://github.com/samuelb01/LTAW-Practicas/blob/7a739a24cb9f178269e9a165e605cc5f41d5ec45/P0/licencia_CC-By-SA.png)
+![](https://github.com/samuelb01/LTAW-Practicas/blob/7a739a24cb9f178269e9a165e605cc5f41d5ec45/P0/wiki/licencia_CC-By-SA.png)
