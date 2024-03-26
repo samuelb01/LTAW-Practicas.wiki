@@ -1,4 +1,16 @@
-# ÍNDICE
+![](https://github.com/samuelb01/LTAW-Practicas/blob/7e7de380031548238547d718b5bd569b1f16648f/P0/wiki/logo-eif.jpg)
+
+## Contenido
+* [Documentación técnica](#Documentación-técnica)
+  * [Introducción](#Introducción)
+  * [Mejoras implementadas](#Mejoras-implementadas)
+  * [Front-end](#Front-end)
+  * [Back-end](#Back-end)
+* [Manual de usuario](#Manual-de-usuario)
+* [Licencia](#Licencia)
+  * [Puesta en marcha del servidor web](#Puesta-en-marcha-del-servidor-web)
+  * [Muestra tienda](#Muestra-tienda)
+Puesta en marcha del servidor web
 
 
 # Documentación técnica
