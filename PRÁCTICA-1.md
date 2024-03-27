@@ -7,9 +7,9 @@
   * [Front-end](#Front-end)
   * [Back-end](#Back-end)
 * [Manual de usuario](#Manual-de-usuario)
-* [Licencia](#Licencia)
   * [Puesta en marcha del servidor web](#Puesta-en-marcha-del-servidor-web)
   * [Muestra tienda](#Muestra-tienda)
+* [Licencia](#Licencia)
 
 
 # Documentación técnica
@@ -149,3 +149,7 @@ En el siguiente vídeo se puede apreciar un vistazo general de la tienda.
 
 También se puede ver en el siguiente vídeo un ejemplo de qué ocurriría si se introduce mal un directorio.
 ![video de la página de error](https://github.com/samuelb01/LTAW-Practicas/blob/2d4f17fb69b773b50c8f27bfd4f5f39b4920da0f/P1/wiki/muestra-pagina-error.gif)
+
+
+# Licencia
+![Licencia](https://github.com/samuelb01/LTAW-Practicas/blob/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
