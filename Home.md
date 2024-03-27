@@ -32,4 +32,4 @@ en [Universidad Rey Juan Carlos](https://www.urjc.es)
 | ASUS ROG STRIX | Windows 11 Home x64bits | AMD Ryzen 7 4800H with Radeon Graphics | 16GB |
 
 # Licencia
-![](https://github.com/samuelb01/LTAW-Practicas/blob/7e7de380031548238547d718b5bd569b1f16648f/P0/wiki/licencia_CC-By-SA.png)
+![](https://github.com/samuelb01/LTAW-Practicas/blob/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
