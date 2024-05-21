@@ -7,8 +7,7 @@
   * [server-chat.js](#server-chat.js)
   * [chat.js](#chat.js)
 * [Manual de usuario](#Manual-de-usuario)
-  * [Puesta en marcha del servidor web](#Puesta-en-marcha-del-servidor-web)
-  * [Muestra tienda](#Muestra-tienda)
+  * [Puesta en marcha del chat](#Puesta-en-marcha-del-chat)
 * [Licencia](#Licencia)
 
 
