@@ -4,8 +4,8 @@
 * [Documentación técnica](#Documentación-técnica)
   * [Introducción](#Introducción)
   * [Mejoras implementadas](#Mejoras-implementadas)
-  * [Front-end](#Front-end)
-  * [Back-end](#Back-end)
+  * [tienda.js](#tienda.js)
+  * [Páginas-dinámicas](#Páginas-dinámicas)
 * [Manual de usuario](#Manual-de-usuario)
   * [Puesta en marcha del servidor web](#Puesta-en-marcha-del-servidor-web)
   * [Muestra tienda](#Muestra-tienda)
@@ -34,9 +34,6 @@ Se pedía continuar con la tienda de la práctica 1 e introducir nuevas funciona
 * Se hace control del stock, cunado se añade un producto al carrito se resta 1 al valor en stock.
 * El autocompletado se ha mejorado para que busque con la primera letra de la categoría y del nombre del producto, ofreciendo más resultados.
 * Si no se encuentran productos se indica con un mensaje.
-
-# Páginas dinámicas
-adasdasd
 
 # tienda.js
 Para poder gestionar todas las solicitudes, cuando se declara el servidor, primero se crea la estructura de la tienda a partir del json creao como base de datos.
@@ -291,17 +288,64 @@ else if (myURL.pathname == '/producto') { //-- CREAR PÁGINA DE LOS PRODUCTOS
 1. Debe descargar la carpeta P2 de mi directorio de prácticas. Puede hacerlo [aquí](https://github.com/samuelb01/LTAW-Practicas/tree/main/P2).
 2. Debe descargar [Visual Studio Code](https://code.visualstudio.com/) y [Node.js](https://nodejs.org/en).
 3. Una vez instalado Visual Studio Code debe ejecutar con node.js el archivo tienda.js.
-![comando](https://github.com/samuelb01/LTAW-Practicas/blob/51d9f93e72e2f9457c820e9861dd116d66b6bd91/P1/wiki/comando.png)
+![comando](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/comando.png)
 4. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/)
 5. Ahora puede utilizar la tienda a su antojo.
 
 ## Muestra tienda
-### jhadalkhjs
-En el siguiente vídeo se puede apreciar un vistazo general de la tienda.
-![video de muestra de la tienda](https://github.com/samuelb01/LTAW-Practicas/blob/495c2f42e16429f5ef75beb5922e5ecd162f60c6/P1/wiki/muestra-tienda.gif)
+### Cabecera añadida
+![cabecera](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/cabecera.png)
 
-También se puede ver en el siguiente vídeo un ejemplo de qué ocurriría si se introduce mal un directorio.
-![video de la página de error](https://github.com/samuelb01/LTAW-Practicas/blob/2d4f17fb69b773b50c8f27bfd4f5f39b4920da0f/P1/wiki/muestra-pagina-error.gif)
+### Búesqueda sin resultados
+![búsqueda sin resultados](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/busqueda-no-resultados.png)
+
+###Búsqeuda con resultados
+![búsqueda con resultados](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/busqueda-resultados.png)
+
+### Se debe iniciar sesión para acceder al carrito
+![iniciar sesión para el carrito](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/inicia-sesion-para-carrito.png)
+
+### Se debe iniciar sesión para comprar
+![inicia sesión para comprar](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/inicia-sesion-para-comprar.png)
+
+### Página de login
+![página login](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/login.png)
+
+### Contraseña incorrecta
+![login incorrecto](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/login-incorrecto.png)
+
+### Login correcto
+![login correcto](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/login-correcto.png)
+
+
+[añadir a carrito](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/addCarrito.png)
+
+
+
+[carrito vacío](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/carrito-vacio.png)
+
+
+
+
+
+
+
+[página logout](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/logout.png)
+
+[direccion vacía pedidos](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/pedidos-direccion-vacia.png)
+
+[producto agotado](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/producto%20agotado.png)
+
+[producto añadido](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/producto-a%C3%B1adido.png)
+
+[registro correcto](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/registro-login.png)
+
+[pagina registro](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/registro.png)
+
+[cabecera con usuario](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/usuario-cabecera.png)
+
+[usuario no existe](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/usuario-no-existe.png)
+
 
 
 # Licencia
