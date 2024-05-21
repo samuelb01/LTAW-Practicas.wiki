@@ -256,18 +256,16 @@ msg_entry.onchange = () => {
 ## Puesta en marcha del chat
 1. Debe descargar la carpeta P3 de mi directorio de prácticas. Puede hacerlo [aquí](https://github.com/samuelb01/LTAW-Practicas/tree/main/P3).
 2. Debe descargar [Visual Studio Code](https://code.visualstudio.com/) y [Node.js](https://nodejs.org/en).
-3. Una vez instalado Visual Studio Code debe ejecutar con node.js el archivo tienda.js.
-![comando](https://github.com/samuelb01/LTAW-Practicas/blob/51d9f93e72e2f9457c820e9861dd116d66b6bd91/P1/wiki/comando.png)
+3. Una vez instalado Visual Studio Code debe ejecutar con node.js el archivo server-chat.js.
+![comando](https://github.com/samuelb01/LTAW-Practicas/blob/bb848901f69058708b82b16e356999f98e3356c0/P3/wiki/comandoP3.png)
 4. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/)
-5. Ahora puede utilizar la tienda a su antojo.
-
-## Muestra tienda
-En el siguiente vídeo se puede apreciar un vistazo general de la tienda.
-![video de muestra de la tienda](https://github.com/samuelb01/LTAW-Practicas/blob/495c2f42e16429f5ef75beb5922e5ecd162f60c6/P1/wiki/muestra-tienda.gif)
-
-También se puede ver en el siguiente vídeo un ejemplo de qué ocurriría si se introduce mal un directorio.
-![video de la página de error](https://github.com/samuelb01/LTAW-Practicas/blob/2d4f17fb69b773b50c8f27bfd4f5f39b4920da0f/P1/wiki/muestra-pagina-error.gif)
-
+5. Primero tendrá que hacer login, introduciendo un nombre de usuario que no exista ya.
+![login-normal](https://github.com/samuelb01/LTAW-Practicas/blob/104d106c43669f13b89c105a3301edcc51346e0f/P3/wiki/login.png)
+![usuario-existe](https://github.com/samuelb01/LTAW-Practicas/blob/104d106c43669f13b89c105a3301edcc51346e0f/P3/wiki/usuario-existe.png)
+6. ¡Una vez acceda al chat ya será libre de chatear con sus amigos!
+![chat](https://github.com/samuelb01/LTAW-Practicas/blob/104d106c43669f13b89c105a3301edcc51346e0f/P3/wiki/mensajes.png)
+7. Por último, hay una serie de comandos disponibles, si introducce el comando "/help" podrá verlos.
+![comandos](https://github.com/samuelb01/LTAW-Practicas/blob/104d106c43669f13b89c105a3301edcc51346e0f/P3/wiki/comandos.png)
 
 # Licencia
 ![Licencia](https://github.com/samuelb01/LTAW-Practicas/blob/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
