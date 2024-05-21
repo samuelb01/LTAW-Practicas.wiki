@@ -7,7 +7,7 @@
   * [chat.js](#chat.js)
   * [index.js](#index.js)
 * [Manual de usuario](#Manual-de-usuario)
-  * [Puesta en marcha del chat](#Puesta-en-marcha-del-chat)
+  * [Puesta en marcha de la aplicación](#Puesta-en-marcha-del-chat)
 * [Licencia](#Licencia)
 
 
@@ -136,7 +136,7 @@ electron.ipcRenderer.on('mensaje', (event, message) => {
 ```
 
 # Manual de usuario
-## Puesta en marcha del chat
+## Puesta en marcha de la aplicación
 1. Debe descargar la carpeta P4 de mi directorio de prácticas. Puede hacerlo [aquí](https://github.com/samuelb01/LTAW-Practicas/tree/main/P4).
 2. Debe descargar [Visual Studio Code](https://code.visualstudio.com/) y [Node.js](https://nodejs.org/en).
 3. Una vez instalado Visual Studio Code debe instalar todas las dependencias necearias con _npm i_
@@ -149,7 +149,7 @@ electron.ipcRenderer.on('mensaje', (event, message) => {
 ![boton-pruebas](https://github.com/samuelb01/LTAW-Practicas/blob/264be51441249219dc00f07d9e90d5cdfa4aa39a/P4/wiki/chat-mensajes.png)
 7. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/)
 8. También podría copiar y pegar la dirección que aparece en al aplicación del servidor.
-9. Una vez acceda al chat solo le queda disfrutar!
+9. ¡Una vez acceda al chat solo le queda disfrutar!
 
 # Licencia
 ![Licencia](https://github.com/samuelb01/LTAW-Practicas/blob/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
