@@ -14,23 +14,14 @@
 
 # Documentación técnica
 ## Introducción
-Se pedía crear una aplicación web que simule una tienda con mínimo 3 productos, haciendo uso de un servidor web que implemente node.js. El puerto a usar debe ser el 9090.
-
-Se ha decidio crear una tienda de figuras Funko llamada _FunkoVerse_.
+Se pide realizar un chat en el que el servidor se encargará de manejar toda la información relacionada con la comunicación de los usuarios.
 
 ## Mejoras implementadas
-* Se han añadido un total de 12 productos.
-* La página de error mostrada permite volver a la página principal de la tienda.
-* En la página de cada producto, a pasar por encima de la imagen del producto, se produce una pequeña animación que muestra la figura fuera de la caja.
-* Según la serie o película a la que pertenezcan las figuras, tendrán un logo de fondo independiente.
-* La tienda tiene su propio logo creado, que se ha puesto de fondo en la página principal.
-* En la página principal, cuando se pasa el cursor por encima de algún producto se porduce una pequeña animación de resalto de las sombras.
-* Cuando el cusor se sitúa encima del botón "Más información" este cambia de color.
-* En la página de cada producto, se ha redactado una descripción personalizada para cada uno.
-* Para una mejor organización de los archivos a gestionar, se han creado varias carpetas
-  * _Pages_ para las páginas html.
-  * _Style_ para las páginas de estilo css.
-  * _Images_ para las imágenes
+* Si al introducir un comando este no existe, el servidor contestará con un mensaje de comando no encontrado que solo verá el usuario a través del chat.
+* Se pide la introducción deun nickname para poder acceder al chat.
+* Si el nickname ya está en uso por otro usuario se mostrará un mensaje indicándolo.
+* Cada vez que se recibe un mensaje escrito por otro usuario se notificará con un sonido.
+* Para distiguir los mensajes de comandos del resto, estos aparecen en color rojo.
 
 
 ## Front-end
