@@ -25,7 +25,7 @@ Se pide realizar un chat en el que el servidor se encargará de manejar toda la 
 
 ## server-chat.js
 Para la realización de la práctica ha sid necesario incluir las siguientes dependencias de librerías:
-```
+```json
 {
   "dependencies": {
     "colors": "^1.4.0",
@@ -36,7 +36,7 @@ Para la realización de la práctica ha sid necesario incluir las siguientes dep
 ```
 
 En cuanto a la estructura del servidor _"server-chat.js"_, al principio se importan los módulos a usar, y se declaran las constantes y variables necesarias.
-```
+```js
 //-- Cargar las dependencias
 const socket = require('socket.io');
 const http = require('http');
@@ -61,7 +61,7 @@ comandos_disponibes = ['help', 'hello', 'date', 'list'];
 ```
 
 Después se manejan los puntos de etrada de la aplicación web, que dependiendo de la url que se solicite, harán una cosa u otra.
-```
+```js
 //-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
 //-- Definir el punto de entrada principal de mi aplicación web
 app.get('/', (req, res) => {
@@ -103,7 +103,7 @@ app.get('/chat', (req, res) => {
 ```
 
 Con el siguiente bloque de código se manejan todas las solicitudes que realiza el usuario desde el cliente:
-```
+```js
 //------------------- GESTION SOCKETS IO
 //-- Evento: Nueva conexion recibida
 io.on('connect', (socket) => {
@@ -170,7 +170,7 @@ io.on('connect', (socket) => {
 ```
 
 Al final del código se lanza el servidor HTTP.
-```
+```js
 //-- Lanzar el servidor HTTP
 //-- ¡Que empiecen los juegos de los WebSockets!
 server.listen(PUERTO);
@@ -178,7 +178,7 @@ console.log("Escuchando en puerto: " + PUERTO);
 ```
 
 Para obtener la fecha cuando el usuario hace uso del comando "/date" se usa la siguiente función:
-```
+```js
 function getDate() {
     //-- padStart asegura que tenga dos dígitos, añadiendo 0 delante si fuese necesario
     const date = new Date();
