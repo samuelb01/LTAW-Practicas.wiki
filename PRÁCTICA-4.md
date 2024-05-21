@@ -2,7 +2,6 @@
 
 ## Contenido
 * [Introducción](#Introducción)
-* [Mejoras implementadas](#Mejoras-implementadas)
 * [Documentación técnica](#Documentación-técnica)
   * [server-chat.js](#server-chat.js)
   * [chat.js](#chat.js)
