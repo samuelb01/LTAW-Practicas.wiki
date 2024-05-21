@@ -24,7 +24,7 @@ Se pide realizar un chat en el que el servidor se encargará de manejar toda la 
 # Documentación técnica
 
 ## server-chat.js
-Para la realización de la práctica ha sid necesario incluir las siguientes dependencias de librerías:
+Para la realización de la práctica ha sido necesario incluir las siguientes dependencias de librerías:
 ```json
 {
   "dependencies": {
