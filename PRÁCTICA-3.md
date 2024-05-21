@@ -255,7 +255,7 @@ msg_entry.onchange = () => {
 ## Puesta en marcha del chat
 1. Debe descargar la carpeta P3 de mi directorio de prácticas. Puede hacerlo [aquí](https://github.com/samuelb01/LTAW-Practicas/tree/main/P3).
 2. Debe descargar [Visual Studio Code](https://code.visualstudio.com/) y [Node.js](https://nodejs.org/en).
-3. Una vez instalado Visual Studio Code debe ejecutar con node.js el archivo server-chat.js.
+3. Una vez instalado Visual Studio Code debe instalar las dependencias necesarias con _npm i_ y ejecutar con node.js el archivo server-chat.js.
 ![comando](https://github.com/samuelb01/LTAW-Practicas/blob/bb848901f69058708b82b16e356999f98e3356c0/P3/wiki/comandoP3.png)
 4. Dirígase a su navegador de confianza e introduzca en la barra de búsqueda la dirección: [http://localhost:9090/](http://localhost:9090/)
 5. Primero tendrá que hacer login, introduciendo un nombre de usuario que no exista ya.
