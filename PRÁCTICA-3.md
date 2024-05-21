@@ -4,7 +4,8 @@
 * [Introducción](#Introducción)
 * [Mejoras implementadas](#Mejoras-implementadas)
 * [Documentación técnica](#Documentación-técnica)
-  *[Server-chat.js](server-chat.js)
+  * [server-chat.js](#server-chat.js)
+  * [chat.js](#chat.js)
 * [Manual de usuario](#Manual-de-usuario)
   * [Puesta en marcha del servidor web](#Puesta-en-marcha-del-servidor-web)
   * [Muestra tienda](#Muestra-tienda)
@@ -193,12 +194,67 @@ function getDate() {
     return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
 }
 ```
+## chat.js
+Al incio del código también se importan los módulos necesarios y se declaran varias constantes que se van a utilizar.
+```js
+//-- Elementos del interfaz
+const display = document.getElementById("display");
+const msg_entry = document.getElementById("msg_entry");
+const disconnect_btn = document.getElementById("boton_desconectar");
 
+//-- Archivo de audio para cunado se envíen mensajes
+const audioMensaje = document.getElementById("miAudio")
 
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+const urlParams = new URLSearchParams(window.location.search);
+const username = urlParams.get('username');
+```
+
+Para saber qué tiene que hacer cada vez que reciba un evento del servidor, se declaran los siguientes evenos de escucha, que agregan al chat diferentes mensajes en función de lo que se requiera.
+```js
+socket.on("connect", () => {
+    //-- Enviar mensaje inicial
+    socket.send([username, "BIENVENIDO AL CHAT"]);
+});         
+
+socket.on("disconnect", ()=> {
+    display.innerHTML="¡¡DESCONECTADO!!"
+})
+
+socket.on("message", (msg)=>{
+    display.innerHTML += '<p style="color:blue">' + msg + '</p>';
+    audioMensaje.play();
+});
+
+socket.on("comando", (msg)=>{
+    display.innerHTML += '<p style="color:red">' + msg + '</p>';
+});
+
+socket.on("rest-of-users", (msg)=>{
+    display.innerHTML += '<p style="color:blue">' + msg + '</p>';
+});
+```
+
+Cada vez que se pulse el botón de enviar se mandará al servidor el mensaje y lo procesará, por si por ejemplo fuse un comando.
+```js
+//-- Al apretar el botón se envía un mensaje al servidor
+msg_entry.onchange = () => {
+
+    if (msg_entry.value) {
+        socket.send([username, msg_entry.value]);
+
+        //-- Borrar el mensaje actual
+        msg_entry.value = "";
+    }
+    
+}
+```
 
 # Manual de usuario
-## Puesta en marcha del servidor web
-1. Debe descargar la carpeta P1 de mi directorio de prácticas. Puede hacerlo [aquí](https://github.com/samuelb01/LTAW-Practicas/tree/main/P1).
+## Puesta en marcha del chat
+1. Debe descargar la carpeta P3 de mi directorio de prácticas. Puede hacerlo [aquí](https://github.com/samuelb01/LTAW-Practicas/tree/main/P3).
 2. Debe descargar [Visual Studio Code](https://code.visualstudio.com/) y [Node.js](https://nodejs.org/en).
 3. Una vez instalado Visual Studio Code debe ejecutar con node.js el archivo tienda.js.
 ![comando](https://github.com/samuelb01/LTAW-Practicas/blob/51d9f93e72e2f9457c820e9861dd116d66b6bd91/P1/wiki/comando.png)
