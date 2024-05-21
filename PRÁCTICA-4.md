@@ -93,7 +93,7 @@ electron.ipcMain.handle('test', (event, message) => {
 ## chat.js
 El archivo _"chat.js"_ no se ha modificado con respecto a la práctica 3.
 
-##index.js
+## index.js
 Para esta práctica se ha creado un archivo html que da la estructura a la aplicación, por lo que se ha creado otro archivo js (_"index.js"_) para procesar información en dicha página.
 
 Se importa el módulo electron y se declaran las constantes que alojan las partes del html donde modificar el texto.
