@@ -317,35 +317,35 @@ else if (myURL.pathname == '/producto') { //-- CREAR PÁGINA DE LOS PRODUCTOS
 ### Login correcto
 ![login correcto](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/login-correcto.png)
 
+### Usuario en la cabecera
+![cabecera con usuario](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/usuario-cabecera.png)
 
-[añadir a carrito](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/addCarrito.png)
+### Cerrar sesión
+![página logout](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/logout.png)
 
+### Usuario introducido no existe
+![usuario no existe](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/usuario-no-existe.png)
 
+### Página de registro
+![pagina registro](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/registro.png)
 
-[carrito vacío](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/carrito-vacio.png)
+### Resgitro correcto e incio de sesión directamente (usuario en la cabecera)
+![registro correcto](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/registro-login.png)
 
+### Carrito vacío
+![carrito vacío](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/carrito-vacio.png)
 
+### Añadir al carrito
+![añadir a carrito](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/addCarrito.png)
 
+### Producto agotado
+![producto agotado](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/producto%20agotado.png)
 
+### Producto añadido
+![producto añadido](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/producto-a%C3%B1adido.png)
 
-
-
-[página logout](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/logout.png)
-
-[direccion vacía pedidos](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/pedidos-direccion-vacia.png)
-
-[producto agotado](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/producto%20agotado.png)
-
-[producto añadido](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/producto-a%C3%B1adido.png)
-
-[registro correcto](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/registro-login.png)
-
-[pagina registro](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/registro.png)
-
-[cabecera con usuario](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/usuario-cabecera.png)
-
-[usuario no existe](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/usuario-no-existe.png)
-
+### Algún campo de realizar pedidos vacío
+![direccion vacía pedidos](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/pedidos-direccion-vacia.png)
 
 
 # Licencia
