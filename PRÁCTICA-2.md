@@ -299,7 +299,7 @@ else if (myURL.pathname == '/producto') { //-- CREAR PÁGINA DE LOS PRODUCTOS
 ### Búesqueda sin resultados
 ![búsqueda sin resultados](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/busqueda-no-resultados.png)
 
-###Búsqeuda con resultados
+### Búsqueda con resultados
 ![búsqueda con resultados](https://github.com/samuelb01/LTAW-Practicas/blob/ec1e4aa74ed4064b5d81f39e77daefd765d7f7e5/P2/wiki/busqueda-resultados.png)
 
 ### Se debe iniciar sesión para acceder al carrito
